@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" role="img" aria-labelledby="title">
+  <title id="title">DataHarvest logo</title>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#174D32" />
+      <stop offset="1" stop-color="#0A261A" />
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="39" height="39" rx="12" fill="url(#background)" stroke="#72C84A" stroke-opacity=".4" />
+  <g transform="translate(4 4)">
+    <path d="M16 3C16 3 27 7 27 18C27 24.075 22.075 29 16 29C9.925 29 5 24.075 5 18C5 7 16 3 16 3Z" fill="#72C84A" fill-opacity=".15" stroke="#72C84A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M16 27V11M16 19L21 15M16 15L11 12" stroke="#A5E86A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="21" cy="15" r="1.5" fill="#FAFBF7" />
+    <circle cx="11" cy="12" r="1.5" fill="#FAFBF7" />
+    <circle cx="16" cy="10" r="2" fill="#A5E86A" />
+  </g>
+</svg>
