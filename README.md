@@ -1,23 +1,14 @@
 <div align="center">
 
+<img src="assets/dataharvest-logo.svg" alt="Original DataHarvest leaf and data-node logo" width="72" />
+
 # DataHarvest
 
 ### Turn data into decisions.
 
-[![TypeScript](https://img.shields.io/badge/TypeScript-7%2B-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=20232A)](https://react.dev/)
-[![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white)](https://vite.dev/)
-[![Express](https://img.shields.io/badge/Node.js%20%2B%20Express-4-339933?logo=nodedotjs&logoColor=white)](https://expressjs.com/)
-
 <br />
 
-<a href="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2800&pause=900&color=2E7D5B&center=true&vCenter=true&width=700&lines=Explore+your+data+with+confidence;Ask+questions+and+discover+insights;Turn+data+into+decisions" target="_blank">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2800&pause=900&color=2E7D5B&center=true&vCenter=true&width=700&lines=Explore+your+data+with+confidence;Ask+questions+and+discover+insights;Turn+data+into+decisions" alt="Animated text: Explore your data with confidence, ask questions and discover insights, and turn data into decisions" />
-</a>
-
-<br />
-
-<img src="assets/readme-particles.svg" alt="Animated green particles moving across a connected data network" width="100%" />
+<img src="assets/readme-live-banner.svg" alt="Animated DataHarvest dashboard with moving particles and live analytics graphics" width="100%" />
 
 <br />
 
@@ -33,7 +24,7 @@
 
 DataHarvest helps turn business data into useful, understandable analysis. Import CSV or Excel files, inspect records, review calculated metrics, explore charts, and use the AI Analyst or SQL tool to investigate your data.
 
-The app's visual experience includes a subtle particle-network background and Motion-powered interface transitions. The animated heading and particle illustration above bring that live motion into this README, too.
+The app's visual experience includes a subtle particle-network background and Motion-powered interface transitions. The live animated banner above brings that motion into this README, alongside the same original leaf-and-data-node logo used in the app.
 
 ## Features
 
@@ -60,6 +51,10 @@ The app's visual experience includes a subtle particle-network background and Mo
 | Server/API | `server.ts` (Express) | Serves the app and provides health, AI chat, SQL-assistance, and Snowflake test endpoints. |
 
 ## Technology stack and skills demonstrated
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind,nodejs,express&perline=6&size=72" alt="Large icons for TypeScript, React, Vite, Tailwind CSS, Node.js, and Express" />
+</div>
 
 **Languages and frontend**
 - TypeScript, React 19, React DOM, HTML, and CSS
@@ -113,7 +108,9 @@ flowchart LR
 ```text
 Data-Harvest/
 ├── assets/
-│   └── readme-particles.svg  # Animated README particle illustration
+│   ├── dataharvest-logo.svg  # Original app logo used in the README
+│   ├── readme-live-banner.svg # Animated README banner with moving particles
+│   └── readme-particles.svg  # Standalone animated particle-network artwork
 ├── src/
 │   ├── components/           # React views and reusable UI components
 │   ├── services/             # Analytics, SQL, and knowledge retrieval logic
